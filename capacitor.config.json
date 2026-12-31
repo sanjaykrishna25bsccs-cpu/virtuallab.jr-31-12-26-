@@ -1,0 +1,6 @@
+{
+  "appId": "com.virtuallabjr.app",
+  "appName": "VirtualLab Jr",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}

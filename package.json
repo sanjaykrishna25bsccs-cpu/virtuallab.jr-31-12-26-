@@ -1,0 +1,19 @@
+{
+  "name": "virtuallab-jr",
+  "version": "1.0.0",
+  "private": true,
+  "description": "VirtualLab Jr - Explore Science. Learn by Doing.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.1",
+    "vite": "^6.0.0"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.2.0"
+  }
+}
